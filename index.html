@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sikanoppapeli</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="setup">
+        <h2>Sikanoppapeli</h2>
+        <label>
+            Pelaajien määrä:
+            <select id="pelaajaMaara">
+                <option value="1">1</option>
+                <option value="2" selected>2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+            </select>
+        </label>
+        <div id="nimiInputs">
+            <label>Pelaaja 1: <input type="text" class="pelaajaNimi" placeholder="Nimi"></label>
+            <label>Pelaaja 2: <input type="text" class="pelaajaNimi" placeholder="Nimi"></label>
+        </div>
+        <label>
+            Noppien määrä:
+            <select id="noppiaMaara">
+                <option value="1">1</option>
+                <option value="2">2</option>
+            </select>
+        </label>
+        <button id="aloitaPainike">Aloita peli</button>
+    </div>
+
+    <div id="game" style="display:none;">
+        <h2 id="vuoroTeksti"></h2>
+        <div id="nopat"></div>
+        <p id="kierrosPisteet"></p>
+        <div>
+            <button id="heitaNoppa">Heitä noppaa</button>
+            <button id="lopetaVuoro">Lopeta vuoro</button>
+        </div>
+        <div id="pisteet"></div>
+        <div id="voittaja"></div>
+        <button id="uusiPeli" style="display:none;">Uusi peli</button>
+        <div id="loki"></div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>

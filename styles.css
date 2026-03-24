@@ -1,0 +1,90 @@
+body {
+    font-family: Arial, sans-serif;
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 0 20px;
+    background: #f5f5f5;
+}
+
+h2 {
+    text-align: center;
+}
+
+#setup label {
+    display: block;
+    margin: 8px 0;
+}
+
+#setup input,
+#setup select {
+    padding: 4px 8px;
+    font-size: 1em;
+}
+
+button {
+    display: inline-block;
+    margin: 10px 5px 10px 0;
+    padding: 10px 20px;
+    font-size: 1em;
+    cursor: pointer;
+    border: none;
+    border-radius: 6px;
+    color: #fff;
+}
+
+#aloitaPainike { background: #4CAF50; }
+#heitaNoppa { background: #2196F3; }
+#lopetaVuoro { background: #FF9800; }
+#uusiPeli { background: #9C27B0; }
+button:hover { opacity: 0.85; }
+
+.die {
+    display: inline-block;
+    width: 80px;
+    height: 80px;
+    line-height: 80px;
+    text-align: center;
+    font-size: 48px;
+    border: 3px solid #333;
+    border-radius: 12px;
+    background: #fff;
+    margin: 10px 5px;
+}
+
+#pisteet {
+    margin: 16px 0;
+    padding: 12px;
+    background: #fff;
+    border-radius: 8px;
+}
+
+#pisteet div {
+    margin: 4px 0;
+}
+
+.active {
+    font-weight: bold;
+    color: #2196F3;
+}
+
+#loki {
+    margin-top: 16px;
+    padding: 10px;
+    background: #fff;
+    border-radius: 8px;
+    max-height: 200px;
+    overflow-y: auto;
+    font-size: 0.9em;
+}
+
+#loki p {
+    margin: 4px 0;
+}
+
+#voittaja {
+    text-align: center;
+    font-size: 1.4em;
+    color: #4CAF50;
+    font-weight: bold;
+    margin: 20px 0;
+}
